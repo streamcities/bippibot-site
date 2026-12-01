@@ -13,6 +13,7 @@ The Bippi Brief is BippiBot's free email for owners, planned for every other Tue
 - [Social on Steroids](https://www.bippibot.com/social-on-steroids): For realtors
 - [Client Newsletters](https://www.bippibot.com/newsletters): Done-for-you newsletters for a practice to send to its customers
 - [The Bippi Brief](https://www.bippibot.com/bippi-brief): BippiBot's own newsletter for business owners
+- [Done for you](https://www.bippibot.com/done-for-you): Book a call with Jay to have a setup built for you
 - [Blog](https://www.bippibot.com/blog): Practical articles for local business owners
 - [About](https://www.bippibot.com/about-us)
 - [Contact](https://www.bippibot.com/contact-us)

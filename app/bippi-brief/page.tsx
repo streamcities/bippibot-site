@@ -65,6 +65,22 @@ export default function BippiBriefPage() {
           we summarize it in our own words and credit it with a link. We do not copy someone else’s text or structure.
         </p>
 
+        <div className="mt-10 rounded-2xl border border-[var(--line-200)] bg-[var(--tint-050)] p-6 sm:p-8">
+          <h2 className="text-2xl font-bold text-[var(--navy-900)]">Have Jay set it up</h2>
+          <p className="mt-3 text-[17px] leading-7 text-[var(--navy-900)]/80">
+            If something in The Bippi Brief or the AI Lab looks useful, but you&apos;d rather I build it for you, I can
+            do that. Tell me what you want set up and we&apos;ll talk it through.
+          </p>
+          <p className="mt-5">
+            <Link
+              href="/done-for-you"
+              className="inline-flex w-full items-center justify-center rounded-full bg-gradient-to-r from-[var(--blue-500)] to-[var(--teal-500)] px-6 py-3.5 text-center text-base font-semibold text-white transition hover:opacity-90 sm:w-auto sm:px-8"
+            >
+              Have Jay set it up
+            </Link>
+          </p>
+        </div>
+
         <div className="mt-10">
           <BippiBriefSignup variant="page" />
         </div>
