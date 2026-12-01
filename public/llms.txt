@@ -1,0 +1,30 @@
+# BippiBot
+
+> BippiBot sets up and manages AI virtual employees for small local businesses, including med spas, clinics, service businesses, and realtors. Based in Sanibel Island, FL and Las Vegas, NV.
+
+The Bippi Brief is BippiBot's free email for owners, planned for every other Tuesday. It covers front desk and follow-up work, AI content creation (including TikTok Shop product videos and short-form clips), and other useful AI for small businesses. When articles draw on research or another publication, they summarize it and link to the source.
+
+## Site
+
+- [Home](https://www.bippibot.com/): Overview of BippiBot services
+- [Automation Packages](https://www.bippibot.com/packages): Sprint, Retainer, and Smart Website
+- [Virtual Employee](https://www.bippibot.com/virtual-employee): Managed AI virtual employee
+- [Real Estate Video](https://www.bippibot.com/real-estate-video): Listing walkthrough videos
+- [Social on Steroids](https://www.bippibot.com/social-on-steroids): For realtors
+- [Client Newsletters](https://www.bippibot.com/newsletters): Done-for-you newsletters for a practice to send to its customers
+- [The Bippi Brief](https://www.bippibot.com/bippi-brief): BippiBot's own newsletter for business owners
+- [Blog](https://www.bippibot.com/blog): Practical articles for local business owners
+- [About](https://www.bippibot.com/about-us)
+- [Contact](https://www.bippibot.com/contact-us)
+- [Privacy Policy](https://www.bippibot.com/privacy-policy)
+- [Terms](https://www.bippibot.com/terms-and-conditions)
+
+## Blog
+
+- [When your front desk is with a patient, who takes the next call?](https://www.bippibot.com/blog/when-the-front-desk-is-with-a-patient): Front Desk & Follow-up
+- [A same-day follow-up list for leads that went quiet](https://www.bippibot.com/blog/same-day-follow-up-list): Front Desk & Follow-up
+- [What to put in a Monday numbers snapshot if you run a local service business](https://www.bippibot.com/blog/monday-numbers-snapshot): AI for Small Business
+
+## Optional
+
+- [Sitemap](https://www.bippibot.com/sitemap.xml)

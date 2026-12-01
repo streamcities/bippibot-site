@@ -9,6 +9,7 @@ const LINKS = [
   { href: "/real-estate-video", label: "Real Estate Video" },
   { href: "/social-on-steroids", label: "For Realtors" },
   { href: "/newsletters", label: "Newsletters" },
+  { href: "/blog", label: "Blog" },
   { href: "/about-us", label: "About" },
   { href: "/contact-us", label: "Contact" },
 ];
