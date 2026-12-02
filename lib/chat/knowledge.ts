@@ -153,7 +153,7 @@ export const FAQ: Faq[] = [
       "BippiBot’s automation packages are The Sprint ($497 flat fee), The Retainer ($397/month), and the Smart Website add-on ($197/month plus a $299 setup fee). There are also Social on Steroids for listing agents, Real Estate Walkthrough Video, Client Newsletters, and an AI virtual employee for medical practices. I can go into any of those, or you can book a 15-minute call with Jay.",
   ],
   [
-    /how much|pricing|price|cost|fee|what does it cost|rates?/i,
+    /how much|pricing|\bprices?\b|\bcosts?\b|\bfees?\b|what does it cost|how much do (they|you|packages|these) cost/i,
     () =>
       "Published prices: The Sprint is $497 flat; The Retainer is $397/month; Smart Website is $197/month plus $299 setup. Social on Steroids is $395/month per agent, $295 per listing ($495 at $1M and up), and $495 setup (waived for founding agents; first listing free). Newsletters are $99/month Automated or $499/month Custom. Walkthrough videos start at $149 per listing, or $249 for Pro. The virtual employee has no price listed — Jay can cover that on a call.",
   ],
