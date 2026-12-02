@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BippiBriefSignup from "@/components/blog/BippiBriefSignup";
 
 export default function Footer() {
   return (
@@ -31,6 +32,8 @@ export default function Footer() {
           <div>
             <p className="mb-3 text-sm font-semibold text-white">Company</p>
             <ul className="space-y-2 text-sm">
+              <li><Link href="/blog" className="hover:text-white">Blog</Link></li>
+              <li><Link href="/bippi-brief" className="hover:text-white">The Bippi Brief</Link></li>
               <li><Link href="/about-us" className="hover:text-white">About</Link></li>
               <li><Link href="/contact-us" className="hover:text-white">Contact</Link></li>
               <li><Link href="/privacy-policy" className="hover:text-white">Privacy Policy</Link></li>
@@ -48,9 +51,12 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-[var(--lavender-300)]/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>&copy; {new Date().getFullYear()} StreamCities, LLC. All Rights Reserved.</p>
-          <p>Sanibel Island, FL &middot; Las Vegas, NV</p>
+        <div className="mt-12 grid gap-8 border-t border-white/10 pt-8 lg:grid-cols-2 lg:items-start">
+          <BippiBriefSignup variant="footer" />
+          <div className="flex flex-col gap-2 text-xs text-[var(--lavender-300)]/60 lg:items-end lg:text-right">
+            <p>&copy; {new Date().getFullYear()} StreamCities, LLC. All Rights Reserved.</p>
+            <p>Sanibel Island, FL &middot; Las Vegas, NV</p>
+          </div>
         </div>
       </div>
     </footer>

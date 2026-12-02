@@ -1,25 +1,38 @@
 import type { MetadataRoute } from "next";
+import { ARTICLES } from "@/lib/blog";
 
 const BASE_URL = "https://www.bippibot.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"] }[] = [
-    { path: "", priority: 1, changeFrequency: "weekly" },
-    { path: "/packages", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/virtual-employee", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/real-estate-video", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/newsletters", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/social-on-steroids", priority: 0.9, changeFrequency: "monthly" },
-    { path: "/about-us", priority: 0.6, changeFrequency: "monthly" },
-    { path: "/contact-us", priority: 0.7, changeFrequency: "monthly" },
-    { path: "/privacy-policy", priority: 0.2, changeFrequency: "yearly" },
-    { path: "/terms-and-conditions", priority: 0.2, changeFrequency: "yearly" },
+  const routes: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"]; lastModified: string }[] = [
+    { path: "", priority: 1, changeFrequency: "weekly", lastModified: "2026-08-19" },
+    { path: "/packages", priority: 0.9, changeFrequency: "monthly", lastModified: "2026-08-19" },
+    { path: "/virtual-employee", priority: 0.9, changeFrequency: "monthly", lastModified: "2026-08-19" },
+    { path: "/real-estate-video", priority: 0.9, changeFrequency: "monthly", lastModified: "2026-08-19" },
+    { path: "/newsletters", priority: 0.9, changeFrequency: "monthly", lastModified: "2026-08-19" },
+    { path: "/social-on-steroids", priority: 0.9, changeFrequency: "monthly", lastModified: "2026-08-19" },
+    { path: "/blog", priority: 0.8, changeFrequency: "weekly", lastModified: "2026-12-01" },
+    { path: "/bippi-brief", priority: 0.8, changeFrequency: "weekly", lastModified: "2026-12-01" },
+    { path: "/done-for-you", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-01" },
+    { path: "/about-us", priority: 0.6, changeFrequency: "monthly", lastModified: "2026-08-19" },
+    { path: "/contact-us", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-08-19" },
+    { path: "/privacy-policy", priority: 0.2, changeFrequency: "yearly", lastModified: "2026-08-19" },
+    { path: "/terms-and-conditions", priority: 0.2, changeFrequency: "yearly", lastModified: "2026-08-19" },
   ];
 
-  return routes.map((r) => ({
+  const pages = routes.map((r) => ({
     url: `${BASE_URL}${r.path}`,
-    lastModified: new Date("2026-08-19"),
+    lastModified: new Date(r.lastModified),
     changeFrequency: r.changeFrequency,
     priority: r.priority,
   }));
+
+  const articles = ARTICLES.map((article) => ({
+    url: `${BASE_URL}/blog/${article.slug}`,
+    lastModified: new Date(article.dateModified),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
+  return [...pages, ...articles];
 }
