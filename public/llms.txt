@@ -11,6 +11,7 @@ The Bippi Brief is BippiBot's free email for owners, planned for every other Tue
 - [Virtual Employee](https://www.bippibot.com/virtual-employee): Managed AI virtual employee
 - [Real Estate Video](https://www.bippibot.com/real-estate-video): Listing walkthrough videos
 - [Social on Steroids](https://www.bippibot.com/social-on-steroids): For realtors
+- [AI Agency](https://www.bippibot.com/ai-agency): AI agency services for local businesses
 - [Client Newsletters](https://www.bippibot.com/newsletters): Done-for-you newsletters for a practice to send to its customers
 - [The Bippi Brief](https://www.bippibot.com/bippi-brief): BippiBot's own newsletter for business owners
 - [Done for you](https://www.bippibot.com/done-for-you): Book a call with Jay to have a setup built for you

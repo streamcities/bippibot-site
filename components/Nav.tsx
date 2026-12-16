@@ -5,6 +5,7 @@ import { useState } from "react";
 
 const LINKS = [
   { href: "/packages", label: "Automation Packages" },
+  { href: "/ai-agency", label: "AI Agency" },
   { href: "/virtual-employee", label: "Virtual Employee" },
   { href: "/real-estate-video", label: "Real Estate Video" },
   { href: "/social-on-steroids", label: "For Realtors" },
