@@ -44,7 +44,7 @@ export default function BrandingPage() {
       <Hero
         crumbs={[{ name: "AI Brand Studio", path: PATH }]}
         eyebrow="AI Brand Studio"
-        title="A look and a voice for your business, ready in days."
+        title="A look and a voice for your business."
         sub="Logo concepts, colors, fonts, and a brand voice guide, drafted by AI assistants and refined by a person, so everything you post looks and sounds like you."
       >
         <BookButton label="Start with a discovery call" />

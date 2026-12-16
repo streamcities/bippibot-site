@@ -49,7 +49,7 @@ export default function PricingPage() {
       <Hero
         crumbs={[{ name: "Packages", path: PATH }]}
         eyebrow="BippiBot AI Agency"
-        title="Simple packages. Clear prices."
+        title="Packages that fit your business. Pricing on your discovery call."
         sub="Month to month. You approve everything. Ad spend is separate."
       >
         <BookButton />
