@@ -15,6 +15,15 @@ const LINKS = [
   { href: "/contact-us", label: "Contact" },
 ];
 
+/** Desktop bar is already full, so this link is in the mobile menu and the footer. */
+const AI_TIPS = { href: "/ai-tips", label: "AI Tips" };
+
+function linksFor(variant: "desktop" | "mobile") {
+  if (variant === "desktop") return LINKS;
+  const blogIndex = LINKS.findIndex((link) => link.href === "/blog");
+  return [...LINKS.slice(0, blogIndex + 1), AI_TIPS, ...LINKS.slice(blogIndex + 1)];
+}
+
 export default function Nav() {
   const [open, setOpen] = useState(false);
 
@@ -29,7 +38,7 @@ export default function Nav() {
         </Link>
 
         <nav className="hidden items-center gap-8 xl:flex">
-          {LINKS.map((l) => (
+          {linksFor("desktop").map((l) => (
             <Link
               key={l.href}
               href={l.href}
@@ -63,7 +72,7 @@ export default function Nav() {
       {open && (
         <div className="border-t border-white/10 bg-[var(--navy-950)] px-6 py-4 xl:hidden">
           <nav className="flex flex-col gap-4">
-            {LINKS.map((l) => (
+            {linksFor("mobile").map((l) => (
               <Link
                 key={l.href}
                 href={l.href}
