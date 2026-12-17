@@ -53,7 +53,9 @@ export default function BlogIndexPage() {
         </ul>
 
         <ul className="mt-10 space-y-6">
-          {ARTICLES.map((article) => (
+          {[...ARTICLES]
+            .sort((a, b) => b.datePublished.localeCompare(a.datePublished))
+            .map((article) => (
             <li key={article.slug}>
               <article className="rounded-2xl border border-[var(--line-200)] bg-white p-6 shadow-sm">
                 <p className="text-xs font-semibold uppercase tracking-wide text-[var(--blue-500)]">
@@ -67,6 +69,9 @@ export default function BlogIndexPage() {
                 <p className="mt-1 text-sm text-[var(--slate-500)]">
                   <time dateTime={article.datePublished}>{formatArticleDate(article.datePublished)}</time>
                 </p>
+                {article.byline ? (
+                  <p className="mt-1 text-sm font-medium text-[var(--navy-800)]">{article.byline}</p>
+                ) : null}
                 <p className="mt-3 text-[var(--navy-900)]/80">{article.description}</p>
                 <p className="mt-4">
                   <Link

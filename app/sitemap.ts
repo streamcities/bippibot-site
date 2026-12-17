@@ -19,7 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/ai-agency/ads", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-16" },
     { path: "/ai-agency/pricing", priority: 0.8, changeFrequency: "monthly", lastModified: "2026-12-16" },
     { path: "/ai-agency/how-it-works", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-16" },
-    { path: "/blog", priority: 0.8, changeFrequency: "weekly", lastModified: "2026-12-01" },
+    { path: "/blog", priority: 0.8, changeFrequency: "weekly", lastModified: "2026-12-16" },
     { path: "/bippi-brief", priority: 0.8, changeFrequency: "weekly", lastModified: "2026-12-01" },
     { path: "/done-for-you", priority: 0.7, changeFrequency: "monthly", lastModified: "2026-12-01" },
     { path: "/about-us", priority: 0.6, changeFrequency: "monthly", lastModified: "2026-08-19" },
