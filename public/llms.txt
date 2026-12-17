@@ -16,6 +16,7 @@ The Bippi Brief is BippiBot's free email for owners, planned for every other Tue
 - [The Bippi Brief](https://www.bippibot.com/bippi-brief): BippiBot's own newsletter for business owners
 - [Done for you](https://www.bippibot.com/done-for-you): Book a call with Jay to have a setup built for you
 - [Blog](https://www.bippibot.com/blog): Practical articles for local business owners
+- [AI for Regular People](https://www.bippibot.com/ai-tips): Practical ways everyday people and small businesses use an AI assistant, in plain English
 - [About](https://www.bippibot.com/about-us)
 - [Contact](https://www.bippibot.com/contact-us)
 - [Privacy Policy](https://www.bippibot.com/privacy-policy)
@@ -26,6 +27,14 @@ The Bippi Brief is BippiBot's free email for owners, planned for every other Tue
 - [When your front desk is with a patient, who takes the next call?](https://www.bippibot.com/blog/when-the-front-desk-is-with-a-patient): Front Desk & Follow-up
 - [A same-day follow-up list for leads that went quiet](https://www.bippibot.com/blog/same-day-follow-up-list): Front Desk & Follow-up
 - [What to put in a Monday numbers snapshot if you run a local service business](https://www.bippibot.com/blog/monday-numbers-snapshot): AI for Small Business
+
+## AI for Regular People
+
+- [Turn what is in the fridge into a weeknight dinner and a grocery list](https://www.bippibot.com/ai-tips/fridge-to-weeknight-dinner): Everyday life
+- [Turn job-site notes into a written estimate and a follow-up text](https://www.bippibot.com/ai-tips/contractor-estimate-and-follow-up): Home services
+- [Write plain-English patient prep instructions and front-desk answers](https://www.bippibot.com/ai-tips/doctors-office-prep-instructions): Doctor's offices
+- [Turn walkthrough notes into a listing description and an open-house follow-up](https://www.bippibot.com/ai-tips/realtor-listing-from-walkthrough-notes): Realtors
+- [Draft weekly specials, catering follow-ups, and calm review replies](https://www.bippibot.com/ai-tips/pizza-shop-specials-and-reviews): Pizza shops
 
 ## Optional
 

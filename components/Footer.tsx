@@ -34,6 +34,7 @@ export default function Footer() {
             <p className="mb-3 text-sm font-semibold text-white">Company</p>
             <ul className="space-y-2 text-sm">
               <li><Link href="/blog" className="hover:text-white">Blog</Link></li>
+              <li><Link href="/ai-tips" className="hover:text-white">AI for Regular People</Link></li>
               <li><Link href="/bippi-brief" className="hover:text-white">The Bippi Brief</Link></li>
               <li><Link href="/about-us" className="hover:text-white">About</Link></li>
               <li><Link href="/contact-us" className="hover:text-white">Contact</Link></li>
