@@ -30,6 +30,9 @@ The Bippi Brief is BippiBot's free email for owners, planned for every other Tue
 
 ## AI for Regular People
 
+- [Using AI on listing photos? New York City wants you to say so.](https://www.bippibot.com/ai-tips/disclose-ai-edited-listing-photos): Realtors
+- [Your doctor's office closes at 5. Its phone doesn't have to.](https://www.bippibot.com/ai-tips/doctors-office-after-hours-phone): Doctor's Offices
+- [She gets a morning briefing from her AI assistant. Here's how to start your own.](https://www.bippibot.com/ai-tips/morning-briefing-from-your-ai-assistant): Small Business
 - [Turn what is in the fridge into a weeknight dinner and a grocery list](https://www.bippibot.com/ai-tips/fridge-to-weeknight-dinner): Everyday life
 - [Turn job-site notes into a written estimate and a follow-up text](https://www.bippibot.com/ai-tips/contractor-estimate-and-follow-up): Home services
 - [Write plain-English patient prep instructions and front-desk answers](https://www.bippibot.com/ai-tips/doctors-office-prep-instructions): Doctor's offices
