@@ -522,6 +522,31 @@ function HealthcareAiEraArticle() {
         Interested in discovering how AI referral automation could benefit your medical practice? Let&apos;s have a
         conversation.
       </p>
+      <p className={p}>
+        Sources:{" "}
+        <a
+          href="https://www.pathlms.com/mgma/courses/329755/webinars/196170"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={a}
+        >
+          MGMA webinar, Oct 6, 2026
+        </a>
+        ,{" "}
+        <a
+          href="https://www.mgma.com/sponsored-solutions/agentic-impact-for-intake-and-beyond"
+          target="_blank"
+          rel="noopener noreferrer"
+          className={a}
+        >
+          MGMA and Insight Health report
+        </a>{" "}
+        and{" "}
+        <a href="https://medsender.com/referral-management" target="_blank" rel="noopener noreferrer" className={a}>
+          Medsender
+        </a>
+        .
+      </p>
 
       <div className="mt-10 border-t border-[var(--line-200)] pt-8">
         <p className="text-[17px] font-semibold leading-7 text-[var(--navy-900)]">Jay McCarthy</p>
