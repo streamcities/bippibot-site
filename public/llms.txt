@@ -24,6 +24,7 @@ The Bippi Brief is BippiBot's free email for owners, planned for every other Tue
 
 ## Blog
 
+- [Healthcare Has Entered the AI Era. So Why Are Medical Practices Still Operating Like It's 1995?](https://www.bippibot.com/blog/healthcare-ai-era): Healthcare Technology
 - [When your front desk is with a patient, who takes the next call?](https://www.bippibot.com/blog/when-the-front-desk-is-with-a-patient): Front Desk & Follow-up
 - [A same-day follow-up list for leads that went quiet](https://www.bippibot.com/blog/same-day-follow-up-list): Front Desk & Follow-up
 - [What to put in a Monday numbers snapshot if you run a local service business](https://www.bippibot.com/blog/monday-numbers-snapshot): AI for Small Business

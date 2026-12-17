@@ -4,6 +4,7 @@ export const BLOG_CATEGORIES = [
   { slug: "front-desk-follow-up", label: "Front Desk & Follow-up" },
   { slug: "ai-content-tiktok-shop", label: "AI Content & TikTok Shop" },
   { slug: "ai-for-small-business", label: "AI for Small Business" },
+  { slug: "healthcare-technology", label: "Healthcare Technology" },
 ] as const;
 
 export type BlogCategorySlug = (typeof BLOG_CATEGORIES)[number]["slug"];
@@ -15,6 +16,18 @@ export type ArticleSource = {
   note?: string;
 };
 
+export type ArticleImage = {
+  /** Responsive hero in /public, shown on the article page. */
+  src: string;
+  width: number;
+  height: number;
+  /** JPEG used for og:image, Twitter, and JSON-LD. Absolute URL is built from this path. */
+  ogSrc: string;
+  ogWidth: number;
+  ogHeight: number;
+  alt: string;
+};
+
 export type Article = {
   slug: string;
   title: string;
@@ -23,11 +36,42 @@ export type Article = {
   dateModified: string;
   category: BlogCategorySlug;
   keywords: string;
+  /** Exact kicker line, when the piece has one. */
+  kicker?: string;
+  /** Person credited on the article. Organization is used in schema when this is absent. */
+  authorName?: string;
+  /** Exact byline, including the leading "By". */
+  byline?: string;
+  image?: ArticleImage;
   /** External research we summarized and linked. Leave empty when the piece is original. */
   sources: ArticleSource[];
 };
 
 export const ARTICLES: Article[] = [
+  {
+    slug: "healthcare-ai-era",
+    title: "Healthcare Has Entered the AI Era. So Why Are Medical Practices Still Operating Like It's 1995?",
+    description:
+      "Jay McCarthy on why medical practices still run referrals like it's 1995, what referral leakage costs, and how agentic AI can book the patient.",
+    datePublished: "2026-12-16",
+    dateModified: "2026-12-16",
+    category: "healthcare-technology",
+    keywords:
+      "referral leakage, agentic AI, medical practice automation, AI referral management, healthcare fax workflows, The Bippi Brief",
+    kicker: "The Bippi Brief | Healthcare Technology & AI Innovation",
+    authorName: "Jay McCarthy",
+    byline: "By Jay McCarthy, Founder of BippiBot",
+    image: {
+      src: "/blog/healthcare-ai-era-hero.webp",
+      width: 1400,
+      height: 788,
+      ogSrc: "/blog/healthcare-ai-era-og.jpg",
+      ogWidth: 1200,
+      ogHeight: 676,
+      alt: "Still Operating Like It's 1995? How AI Referral Automation Is Modernizing Medical Practices",
+    },
+    sources: [],
+  },
   {
     slug: "when-the-front-desk-is-with-a-patient",
     title: "When your front desk is with a patient, who takes the next call?",
