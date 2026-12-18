@@ -31,6 +31,9 @@ The Bippi Brief is BippiBot's free email for owners, planned for every other Tue
 
 ## AI for Regular People
 
+- [Her mom spent 8 hours a week fighting printers. Now an AI assistant handles the IT.](https://www.bippibot.com/ai-tips/ai-assistant-handles-home-print-shop-it): Small Business
+- [House hunting in plain English: AI search that shows trade-offs instead of hiding homes.](https://www.bippibot.com/ai-tips/plain-english-home-search-trade-offs): Real Estate
+- [He turned 53,356 texts with his wife into a "Wrapped" Christmas gift using AI.](https://www.bippibot.com/ai-tips/wrapped-christmas-gift-from-text-messages): Everyday Life
 - [Using AI on listing photos? New York City wants you to say so.](https://www.bippibot.com/ai-tips/disclose-ai-edited-listing-photos): Realtors
 - [Your doctor's office closes at 5. Its phone doesn't have to.](https://www.bippibot.com/ai-tips/doctors-office-after-hours-phone): Doctor's Offices
 - [She gets a morning briefing from her AI assistant. Here's how to start your own.](https://www.bippibot.com/ai-tips/morning-briefing-from-your-ai-assistant): Small Business
