@@ -31,6 +31,9 @@ The Bippi Brief is BippiBot's free email for owners, planned for every other Tue
 
 ## AI for Regular People
 
+- [Using ChatGPT to troubleshoot a kitchen sink before paying for a plumber](https://www.bippibot.com/ai-tips/chatgpt-troubleshoot-kitchen-sink-before-plumber): Everyday Life
+- [Why a solo realtor kept her AI receptionist and a physical therapy clinic ditched theirs](https://www.bippibot.com/ai-tips/realtor-kept-ai-receptionist-pt-clinic-ditched-it): Small Business
+- [How a solo owner kept client work moving after losing two staffers](https://www.bippibot.com/ai-tips/solo-owner-kept-client-work-moving-with-claude): Small Business
 - [Her mom spent 8 hours a week fighting printers. Now an AI assistant handles the IT.](https://www.bippibot.com/ai-tips/ai-assistant-handles-home-print-shop-it): Small Business
 - [House hunting in plain English: AI search that shows trade-offs instead of hiding homes.](https://www.bippibot.com/ai-tips/plain-english-home-search-trade-offs): Real Estate
 - [He turned 53,356 texts with his wife into a "Wrapped" Christmas gift using AI.](https://www.bippibot.com/ai-tips/wrapped-christmas-gift-from-text-messages): Everyday Life
