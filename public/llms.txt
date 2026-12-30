@@ -31,6 +31,8 @@ The Bippi Brief is BippiBot's free email for owners, planned for every other Tue
 
 ## AI for Regular People
 
+- [Before you plan AI for 2027, find your most boring task](https://www.bippibot.com/ai-tips/find-your-most-boring-task): Small Business
+- [Realtors: ChatGPT has a real estate mode now. Start with the boring stuff.](https://www.bippibot.com/ai-tips/realtor-chatgpt-real-estate-mode): Realtors
 - [Using ChatGPT to troubleshoot a kitchen sink before paying for a plumber](https://www.bippibot.com/ai-tips/chatgpt-troubleshoot-kitchen-sink-before-plumber): Everyday Life
 - [Why a solo realtor kept her AI receptionist and a physical therapy clinic ditched theirs](https://www.bippibot.com/ai-tips/realtor-kept-ai-receptionist-pt-clinic-ditched-it): Small Business
 - [How a solo owner kept client work moving after losing two staffers](https://www.bippibot.com/ai-tips/solo-owner-kept-client-work-moving-with-claude): Small Business
