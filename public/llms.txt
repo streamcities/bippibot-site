@@ -31,6 +31,8 @@ The Bippi Brief is BippiBot's free email for owners, planned for every other Tue
 
 ## AI for Regular People
 
+- [Planning AI training this year? Start with one weekly task.](https://www.bippibot.com/ai-tips/ai-training-one-weekly-task): Small Business
+- [That payment screenshot might be fake. Check your own account.](https://www.bippibot.com/ai-tips/fake-payment-screenshot): Restaurants
 - [Use AI to find the reason you'll quit your resolution before February does.](https://www.bippibot.com/ai-tips/ask-ai-why-youll-quit-your-goal): Everyday Life
 - [Thinking about an AI receptionist? Count your missed calls first.](https://www.bippibot.com/ai-tips/count-missed-calls-before-ai-receptionist): Small Business
 - [Too small for an inventory system? These restaurant owners built one from receipt photos.](https://www.bippibot.com/ai-tips/restaurant-inventory-from-receipt-photos): Restaurants
